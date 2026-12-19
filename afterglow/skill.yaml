@@ -1,0 +1,5 @@
+name: "afterglow"
+title: "Afterglow"
+description: "Use when a message or image mentions plans, a pending result, sustained stress, a personal interest, or a change in any of these. Consider a follow-up without waiting for a reminder request. Also use for replies, shared discoveries, preference changes, and scheduled Afterglow checks."
+category: "Learning and customization"
+include_in_prompt: true

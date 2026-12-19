@@ -1,0 +1,10 @@
+# Local state does not belong in the shared skill
+afterglow-data/
+state.json
+.env
+.env.*
+__pycache__/
+.venv/
+*.zip
+.DS_Store
+Thumbs.db
