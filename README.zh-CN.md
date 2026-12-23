@@ -14,7 +14,7 @@
 
 Afterglow 沿用你熟悉的 Muse 语气。除了跟进近况，你还可以让它偶尔分享有意思的链接，比如你喜欢的车队刚官宣的转会消息。
 
-[下载安装文件](Afterglow.txt) · [查看技能规则](afterglow/SKILL.md) · [试跑指南](docs/验收场景.md) · [更新说明（英文）](CHANGELOG.md)
+[下载安装文件](Afterglow.txt) · [查看技能规则](afterglow/SKILL.md) · [试跑指南](docs/验收场景.md) · [更新说明（英文）](https://github.com/cloveiso22-mylove/Afterglow/releases)
 
 ## 安装
 

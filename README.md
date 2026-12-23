@@ -14,7 +14,7 @@ If you've already said the talk went well, Muse skips the question. If you leave
 
 Afterglow keeps Muse's familiar voice. You can also ask it to share the occasional link, like a driver announcement from your favorite team.
 
-[Get Afterglow.txt](Afterglow.txt) · [Read the skill](afterglow/SKILL.md) · [Try it out](docs/acceptance.md) · [What changed](CHANGELOG.md)
+[Get Afterglow.txt](Afterglow.txt) · [Read the skill](afterglow/SKILL.md) · [Try it out](docs/acceptance.md) · [What changed](https://github.com/cloveiso22-mylove/Afterglow/releases)
 
 ## Install
 
