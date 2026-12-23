@@ -1,7 +1,8 @@
 """Build and verify Afterglow.txt with Python 3 and PyYAML.
 
 Edit the two files in afterglow/ first. From the repository root, run
-python tools/pack.py --build to regenerate the bundle or python tools/pack.py to verify it.
+python tools/pack.py --build to write the bundle. Without --build, validate the
+sources and compare any existing local bundle.
 """
 
 import argparse
@@ -75,6 +76,14 @@ def build(files):
     return text.encode("utf-8")
 
 
+def verify_local_bundle(expected):
+    require(not OUTPUT.is_symlink(), "Unexpected symlink for Afterglow.txt")
+    if not OUTPUT.exists():
+        return "in-memory bundle"
+    require(OUTPUT.read_bytes() == expected, "Stale Afterglow.txt. Run tools/pack.py --build")
+    return "local Afterglow.txt"
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--build", action="store_true", help="update Afterglow.txt")
@@ -85,8 +94,8 @@ def main():
     if args.build:
         require(not OUTPUT.is_symlink(), "Refusing to overwrite a symlink")
         OUTPUT.write_bytes(expected)
-    require(OUTPUT.read_bytes() == expected, "Stale Afterglow.txt. Run tools/pack.py --build")
-    print(f"OK: two sources, metadata, state, task paths, attachment ({len(expected)} bytes)")
+    verified = verify_local_bundle(expected)
+    print(f"OK: two sources, metadata, state, task paths, {verified} ({len(expected)} bytes)")
 
 
 if __name__ == "__main__":

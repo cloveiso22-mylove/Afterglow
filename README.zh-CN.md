@@ -14,14 +14,14 @@
 
 Afterglow 沿用你熟悉的 Muse 语气。除了跟进近况，你还可以让它偶尔分享有意思的链接，比如你喜欢的车队刚官宣的转会消息。
 
-[下载安装文件](Afterglow.txt) · [查看技能规则](afterglow/SKILL.md) · [试跑指南](docs/验收场景.md) · [更新说明（英文）](https://github.com/cloveiso22-mylove/Afterglow/releases)
+[下载 v0.1.0-beta](https://github.com/cloveiso22-mylove/Afterglow/releases/download/v0.1.0-beta/Afterglow.txt) · [查看技能规则](afterglow/SKILL.md) · [试跑指南](docs/验收场景.md) · [更新说明（英文）](https://github.com/cloveiso22-mylove/Afterglow/releases)
 
 ## 安装
 
 Afterglow 是社区自定义技能，通过 Muse 主聊天写入个人工作区。目前没有已确认的官方一键导入入口。
 
-1. 打开 [Afterglow.txt](Afterglow.txt)，点击 **Download raw file**。只需这一个文件。
-2. 在 [Muse](https://muse.ai/) 打开 **聊天 → 主聊天**。复制文件全文，保留四个标记。
+1. 从 GitHub Releases 下载 [Afterglow.txt](https://github.com/cloveiso22-mylove/Afterglow/releases/download/v0.1.0-beta/Afterglow.txt)，用文本编辑器打开。
+2. 复制文件全文，保留四个标记。然后在 [Muse](https://muse.ai/) 打开 **聊天 → 主聊天**。
 3. 把下面的安装请求放在文件全文前面，合并成一条消息发给 Muse。粘贴内容会留在聊天历史里。
 
 ```text
@@ -103,6 +103,10 @@ Afterglow 是社区自定义技能，通过 Muse 主聊天写入个人工作区�
 后台检查和搜索都可能消耗额度。主动联网搜索需要单独开启。你可以设定剩余额度下限，额度不足或读不到额度时暂停搜索。
 
 **卸载**时，请 Muse 先停用并核对 Afterglow 的定时任务，再移除技能和它的私有数据。只删除文件可能留下仍在运行的任务。
+
+## 从源码打包
+
+安装 Python 3 和 PyYAML 后，在仓库根目录运行 `python tools/pack.py --build` 生成本地安装包 `Afterglow.txt`。运行 `python tools/check_pending.py` 可检查规则并对验收工具进行自测。
 
 ## 测试状态
 

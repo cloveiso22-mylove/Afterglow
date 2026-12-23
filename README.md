@@ -14,14 +14,14 @@ If you've already said the talk went well, Muse skips the question. If you leave
 
 Afterglow keeps Muse's familiar voice. You can also ask it to share the occasional link, like a driver announcement from your favorite team.
 
-[Get Afterglow.txt](Afterglow.txt) · [Read the skill](afterglow/SKILL.md) · [Try it out](docs/acceptance.md) · [What changed](https://github.com/cloveiso22-mylove/Afterglow/releases)
+[Download v0.1.0-beta](https://github.com/cloveiso22-mylove/Afterglow/releases/download/v0.1.0-beta/Afterglow.txt) · [Read the skill](afterglow/SKILL.md) · [Try it out](docs/acceptance.md) · [What changed](https://github.com/cloveiso22-mylove/Afterglow/releases)
 
 ## Install
 
 Afterglow uses a community installation method. You ask Muse to save the skill in your private workspace through the main chat. There is no confirmed official one-click importer.
 
-1. Open [Afterglow.txt](Afterglow.txt) and select **Download raw file**. That's the only file you need.
-2. In [Muse](https://muse.ai/), open **Chat → Main chat** and copy the full file text, including all four markers.
+1. Download [Afterglow.txt](https://github.com/cloveiso22-mylove/Afterglow/releases/download/v0.1.0-beta/Afterglow.txt) from GitHub Releases. Open it in a text editor.
+2. Copy the entire file, including all four markers. Open **Chat → Main chat** in [Muse](https://muse.ai/).
 3. Paste the text below this request and send both in one message. The text stays in chat history.
 
 ```text
@@ -104,6 +104,10 @@ With sharing on, Muse can send a source link when it finds something you might e
 Background checks and searches can use your allowance. Proactive web search requires separate permission. Choose a minimum remaining allowance. Muse skips searches if it can't read the balance or the balance is at or below that threshold.
 
 **To uninstall**, ask Muse to stop and verify Afterglow's tasks before removing the skill and its private data. Deleting only the files can leave tasks running.
+
+## Build from source
+
+With Python 3 and PyYAML installed, run `python tools/pack.py --build` from the repository root to generate `Afterglow.txt` locally. Run `python tools/check_pending.py` to check the rules and test the trace checker.
 
 ## Test status
 

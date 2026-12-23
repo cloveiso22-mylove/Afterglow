@@ -84,11 +84,10 @@ def main():
     args = parser.parse_args()
     files = pack.read_sources()
     pack.validate(files)
-    bundle = pack.OUTPUT.read_bytes()
-    if bundle != pack.build(files):
-        raise ValueError("Stale bundle")
+    bundle = pack.build(files)
+    verified = pack.verify_local_bundle(bundle)
     check_rules(bundle.decode("utf-8"))
-    print("Bundle and static rule checks passed")
+    print(f"Checked {verified} and static rules")
     self_test()
     if args.trace:
         verify_trace(json.loads(args.trace.read_text(encoding="utf-8-sig")))
