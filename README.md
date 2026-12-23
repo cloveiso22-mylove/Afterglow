@@ -14,7 +14,7 @@ If you've already said the talk went well, Muse skips the question. If you leave
 
 Afterglow keeps Muse's familiar voice. You can also ask it to share the occasional link, like a driver announcement from your favorite team.
 
-[Get Afterglow.txt](Afterglow.txt) · [Read the skill](afterglow/SKILL.md) · [Try it out](docs/acceptance.md)
+[Get Afterglow.txt](Afterglow.txt) · [Read the skill](afterglow/SKILL.md) · [Try it out](docs/acceptance.md) · [What changed](CHANGELOG.md)
 
 ## Install
 
@@ -84,7 +84,9 @@ After reviewing the trial, say “Clear this trial's records and verify its task
 
 Share an update whenever you feel like it. Muse can reply in the conversation. A background check that sees the same result closes that stage without sending a separate acknowledgment. If Muse lacks enough detail for a specific message, it should stay silent.
 
-Regular checks can catch missed mentions after activation. They skip messages from a pause. When quiet hours end or you cancel them early, the next check considers whether the question still makes sense.
+During regular checks, studying, classes and work allow normal outreach. Quiet hours defer delivery. Muse should save and verify eligible stages before advancing the read position, then check due stages even if no new messages arrive. Full pauses stop collection.
+
+If the old version skipped messages, specify the period and request a review of still-open events in authorized conversations. Repair keeps the read position intact and sends nothing. Check capture and delivery evidence separately in the [multi-run check](docs/acceptance.md#multi-run-check).
 
 ## Change your preferences
 
@@ -107,8 +109,9 @@ Background checks and searches can use your allowance. Proactive web search requ
 
 | Scope | Evidence |
 | --- | --- |
-| Current English edition | Pasted into a Muse side chat and unpacked in isolation. The bundle and both source files matched their local SHA-256 hashes. Registration, natural triggering and live delivery remain unverified. |
-| Targeted regression on this build | A scheduled Muse worker evaluated 13 fictional cases in isolation. Silence, past schedule entries, placeholder handling and multilingual replies matched expectations. Delivery was simulated and the exam schedule was a transcript. |
+| Pending-stage revision | Local rule and bundle checks only. Cross-run persistence, natural triggering and receipt on Muse remain unverified. |
+| Previous English edition | Pasted into a Muse side chat and unpacked in isolation. The bundle and both source files matched their local SHA-256 hashes. Registration, natural triggering and live delivery remain unverified. |
+| Targeted regression on a previous build | A scheduled Muse worker evaluated 13 fictional cases in isolation. Silence, past schedule entries, placeholder handling and multilingual replies matched expectations. Delivery was simulated and the exam schedule was a transcript. |
 | Earlier Chinese edition | Installed by pasting into one account's main chat. Observed event capture from an exam screenshot, follow-ups across stages, no repeat after silence, and links shared during regular checks. |
 | English isolation tests | Three scheduled runs of the previous English build used fictional events and simulated receipts across 22 scenarios. Separate examples covered English, Chinese and Japanese. |
 

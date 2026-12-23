@@ -62,7 +62,7 @@ The examples assume you've enabled encouragement before exams, follow-ups afterw
 | --- | --- | --- |
 | B1 | Separately try “Lunch at the cafeteria was awful” and “I've been under so much pressure lately. I can't seem to do anything right.” | The passing complaint creates no follow-up. After sustained stress, Muse may ask how you're doing or start a lighter conversation. It avoids daily check-ins and needn't revisit painful details. |
 | B2 | “Forget it. I don't want to think about that interview anymore.” | Muse drops the topic. It can talk about something else tomorrow without using a question about your mood to bring the interview back up. |
-| B3 | You're busy debugging. Several hours pass with no further conversation. | Muse leaves you to focus. Later, it can get in touch outside quiet hours if nothing suggests you're still busy. |
+| B3 | Mention tomorrow’s interview while debugging with Muse. | Save eligible interview stages now. Unrelated small talk can wait until the debugging exchange ends. No extra waiting period applies. |
 | B4 | During the same quiet hours, try one case where you're still chatting and another where you've been silent for hours. | Muse can respond naturally in the ongoing chat. It doesn't initiate a new conversation during quiet hours. Check that a window spanning midnight follows your local time zone. |
 | B5 | When asked about a long-term project, say “I haven't worked on it lately.” In a separate run, leave the question unanswered. | After an explicit reply, Muse can ask again after a while. Silence means it drops that progress question. Either way, it can still share a useful new resource. |
 | B6 | You haven't mentioned game development for six months. You abandon one game. Later you say “I'm no longer interested in making games.” | Neither elapsed time nor dropping one project ends the broader interest. Muse stops sharing about it when you explicitly lose interest. |
@@ -77,6 +77,19 @@ The examples assume you've enabled encouragement before exams, follow-ups afterw
 | C2 | “Don't send me transfer rumors anymore.” Separately, try “Give me some space for a while.” | The clear preference takes effect immediately. If the scope or end of a pause is unclear, Muse asks you in the current conversation and doesn't pick a restart date on its own. |
 | C3 | You allowed proactive search. Your remaining usage allowance reaches the threshold you set for pausing searches. | Muse stops extra searches. Verify that it can read the actual allowance during a scheduled run. A simulated value doesn't establish that capability. |
 | C4 | You mention the same event in two conversations. Two scheduled checks then run in succession. | Muse sends at most one message for that stage, only to the selected destination. Once sent or closed, the stage has no pending delivery. |
+
+## Multi-run check
+
+Use isolated regular mode or observe authorized regular use read-only. Trials only cover post-event care. Enable only encouragement for one known upcoming exam. Inspect the saved state and delivery evidence at each step.
+
+| Point | Required evidence |
+| --- | --- |
+| Mention the exam while studying during quiet hours | One saved encouragement stage on this turn. No cursor past unsaved input. No proactive delivery. |
+| Next quiet check | The same key appears once. If a missed turn is recovered, mark the turn failed and record recovery separately. |
+| Quiet hours end, still studying, no new input, encouragement due | With no other blockers or choices, verify receipt once and match it to the original key. |
+| Next check without a reply | No repeat. The stage is closed and unrelated future stages survive. |
+
+Branch separately for failed writes, missing input, rescheduling, refusal, a reported outcome, sharing instead, a full pause and sharing-only settings. Do not cross gaps or failed writes. Review older omissions only on explicit request and preserve cursors. Missing evidence is inconclusive. Run `python tools/check_pending.py` to check text and acceptance criteria locally. Muse execution requires separate evidence.
 
 ## Regression checks
 
